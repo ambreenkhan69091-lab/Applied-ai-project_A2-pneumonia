@@ -1,6 +1,6 @@
 # Week 8 – Pneumonia X-ray & Clinical Note API
 
-**Name:**Ambreen Khan  |  **Course:** AI, MPHIL, 2nd Semester
+**Name:** Ambreen Khan  |  **Course:** AI, MPHIL, 2nd Semester
 
 ## Overview
 In this project, I built a **FastAPI** service that combines my earlier work:
